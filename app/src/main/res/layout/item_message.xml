@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal"
+    android:gravity="center_vertical" android:paddingStart="12dp" android:paddingEnd="12dp" android:paddingTop="3dp" android:paddingBottom="3dp">
+    <View android:id="@+id/leftSpacer" android:layout_width="0dp" android:layout_height="1dp" android:visibility="gone" />
+    <TextView android:id="@+id/textMessage" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:maxWidth="280dp" android:padding="12dp" android:text="@string/hello_message" android:textColor="#172B4D" android:textSize="15sp" android:background="#E2E8F0" />
+    <ImageView android:id="@+id/imageMessage" android:layout_width="240dp" android:layout_height="220dp" android:visibility="gone"
+        android:scaleType="centerCrop" android:contentDescription="@string/shared_image_desc" android:background="#E2E8F0" />
+    <View android:id="@+id/rightSpacer" android:layout_width="0dp" android:layout_height="1dp" android:visibility="visible" />
+</LinearLayout>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="#F6F8FC"
+    android:fitsSystemWindows="true" android:paddingStart="16dp" android:paddingEnd="16dp">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical" android:paddingTop="8dp" android:paddingBottom="4dp">
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+            <TextView android:id="@+id/homeTitle" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="@string/easy_chat" android:textColor="#172B4D" android:textSize="28sp" android:textStyle="bold" />
+            <TextView android:id="@+id/homeSubtitle" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="@string/stay_connected" android:textColor="#718096" android:textSize="14sp" />
+        </LinearLayout>
+        <Button android:id="@+id/buttonEditProfile" android:layout_width="wrap_content" android:layout_height="44dp"
+            android:text="@string/profile" android:textAllCaps="false" android:backgroundTint="#E3EBFF" android:textColor="#2457B2" />
+    </LinearLayout>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="8dp">
+        <Button android:id="@+id/buttonFindUsers" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1"
+            android:text="@string/new_chat" android:textAllCaps="false" android:backgroundTint="#246BFD" android:textColor="#FFFFFF" />
+        <Button android:id="@+id/buttonCreateGroup" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1"
+            android:layout_marginStart="8dp" android:text="@string/create_group" android:textAllCaps="false" android:backgroundTint="#E3EBFF" android:textColor="#2457B2" />
+    </LinearLayout>
+    <Button android:id="@+id/buttonAdmin" android:layout_width="match_parent" android:layout_height="44dp"
+        android:layout_marginTop="4dp" android:text="@string/admin_console" android:textAllCaps="false"
+        android:backgroundTint="#DCE8FF" android:textColor="#174A9A" android:visibility="gone" />
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal"
+        android:layout_marginTop="8dp" android:background="#EAF0FC" android:padding="4dp">
+
+        <Button
+            android:id="@+id/buttonChatsTab"
+            android:layout_width="12dp"
+            android:layout_height="42dp"
+            android:layout_weight="1"
+            android:backgroundTint="#246BFD"
+            android:text="@string/chats_tab"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF" />
+        <Button android:id="@+id/buttonGroupsTab" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1"
+            android:text="@string/groups_tab" android:textAllCaps="false" android:backgroundTint="#E3EBFF" android:textColor="#2457B2" />
+    </LinearLayout>
+    <TextView android:id="@+id/listHeading" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="@string/your_chats" android:textColor="#172B4D" android:textSize="19sp" android:textStyle="bold"
+        android:paddingTop="12dp" android:paddingBottom="6dp" />
+    <TextView android:id="@+id/emptyChats" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="@string/no_chats_yet" android:textColor="#718096" android:textSize="14sp"
+        android:gravity="center" android:padding="16dp" android:visibility="gone" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/recyclerIndividualChats" android:layout_width="match_parent"
+        android:layout_height="0dp" android:layout_weight="1" android:clipToPadding="false" android:paddingBottom="8dp" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/recyclerGroups" android:layout_width="match_parent"
+        android:layout_height="0dp" android:layout_weight="1" android:clipToPadding="false" android:paddingBottom="8dp" android:visibility="gone" />
+</LinearLayout>

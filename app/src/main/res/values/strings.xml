@@ -1,0 +1,118 @@
+<resources>
+    <string name="app_name">EasyChat Admin Clone</string>
+    <string name="easy_chat">EasyChat</string>
+    <string name="next">Next</string>
+    <string name="admin_console_title">Administrator Console</string>
+    <string name="admin_console_subtitle">Manage users, review reports, and remove inappropriate messages.</string>
+    <string name="admin_refresh_data">Refresh data</string>
+    <string name="admin_all_users">All users</string>
+    <string name="admin_reported_users">Reported users</string>
+    <string name="admin_chat_messages">Chat messages</string>
+    <string name="admin_review_messages_hint">Review messages below and delete inappropriate content.</string>
+
+    <!-- Chat Activity -->
+    <string name="chat_user_name">User Name</string>
+    <string name="chat_report_user">Report user</string>
+    <string name="chat_search_messages_hint">Search messages&#8230;</string>
+    <string name="search">Search</string>
+    <string name="chat_attach_image_desc">Attach image</string>
+    <string name="chat_type_message_hint">Type a message&#8230;</string>
+    <string name="send">Send</string>
+
+    <!-- Create Group Activity -->
+    <string name="create_group_title">Create a Group</string>
+    <string name="create_group_name_hint">Enter group name</string>
+    <string name="continue_btn">Continue</string>
+
+    <!-- Create Password Activity -->
+    <string name="step_one">1</string>
+    <string name="step_two">2</string>
+    <string name="step_three">3</string>
+    <string name="create_password_title">Create Password</string>
+    <string name="create_password_subtitle">Choose a secure password for your account</string>
+    <string name="enter_password_hint">Enter password</string>
+    <string name="confirm_password_hint">Confirm password</string>
+    <string name="next_spaces">Next  </string>
+
+    <!-- Create Profile Activity -->
+    <string name="create_profile_title">Create Profile</string>
+    <string name="create_profile_subtitle">Tell us a little about yourself</string>
+    <string name="profile_picture_placeholder_desc">Profile picture placeholder</string>
+    <string name="full_name_hint">Full name</string>
+    <string name="username_hint">Username</string>
+    <string name="create_account_btn">Create Account</string>
+
+    <!-- Edit Profile Activity -->
+    <string name="back_arrow">‹   Back</string>
+    <string name="go_back_desc">Go back</string>
+    <string name="edit_profile_title">Edit Profile</string>
+    <string name="edit_profile_subtitle">Keep your information up to date</string>
+    <string name="avatar_initial">A</string>
+    <string name="your_profile">Your profile</string>
+    <string name="update_profile_subtitle">Update your name and username below</string>
+    <string name="full_name_label">Full name</string>
+    <string name="enter_full_name_hint">Enter your full name</string>
+    <string name="username_label">Username</string>
+    <string name="choose_username_hint">Choose a username</string>
+    <string name="save_changes">Save Changes</string>
+    <string name="log_out">Log Out</string>
+
+    <!-- Find Users Activity -->
+    <string name="find_people_title">Find People</string>
+    <string name="find_people_subtitle">Find friends and start a conversation</string>
+    <string name="search_name_username_hint">Search name or username</string>
+    <string name="loading_users">Loading users&#8230;</string>
+
+    <!-- Login Activity -->
+    <string name="welcome_back_title">Welcome Back!</string>
+    <string name="login_subtitle">Log in to continue to EasyChat</string>
+    <string name="email_address_hint">Email address</string>
+    <string name="password_hint">Password</string>
+    <string name="log_in">Log In</string>
+    <string name="new_to_easychat">New to EasyChat? Create Account</string>
+
+    <!-- Login Phone Number Activity -->
+    <string name="mobile_phone_icon_desc">Mobile phone icon</string>
+    <string name="enter_email_address_title">Enter Email Address</string>
+    <string name="enter_email_address_hint">Enter Your Email Address</string>
+
+    <!-- Main Activity -->
+    <string name="stay_connected">Stay connected</string>
+    <string name="profile">Profile</string>
+    <string name="new_chat">＋ New Chat</string>
+    <string name="create_group">＋ Create Group</string>
+    <string name="admin_console">Administrator Console</string>
+    <string name="chats_tab">Chats</string>
+    <string name="groups_tab">Groups</string>
+    <string name="your_chats">Your Chats</string>
+    <string name="no_chats_yet">No chats yet. Start a new conversation.</string>
+
+    <!-- Select Group Members Activity -->
+    <string name="select_group_members_title">Select Group Members</string>
+    <string name="select_group_members_subtitle">Select at least one person to add to your group.</string>
+    <string name="create_group_btn">Create Group</string>
+
+    <!-- Splash Activity -->
+    <string name="developed_by">developed by P.Anirudh</string>
+
+    <!-- Welcome Activity -->
+    <string name="welcome_tagline_1">Connect. Chat. Share.</string>
+    <string name="welcome_tagline_2">Stay connected with the people who matter.</string>
+    <string name="create_account">Create Account</string>
+
+    <!-- Item Conversation -->
+    <string name="checking_status">Checking status&#8230;</string>
+    <string name="latest_message">Latest message</string>
+
+    <!-- Item Group Member -->
+    <string name="member_name">Member name</string>
+
+    <!-- Item Message -->
+    <string name="hello_message">Hello!</string>
+    <string name="shared_image_desc">Shared image</string>
+
+    <!-- Item User -->
+    <string name="username_at_symbol">\@username</string>
+    <string name="user_initial">U</string>
+    <string name="full_name">Full Name</string>
+</resources>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "512270858738",
+    "project_id": "easychat-dade8",
+    "storage_bucket": "easychat-dade8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:512270858738:android:2571f9a21779a596aa936b",
+        "android_client_info": {
+          "package_name": "com.anirudh.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBvoGO4lc0TuJb_R9YF9Vvly4O8KHBh_V8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
